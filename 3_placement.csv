@@ -1,0 +1,51 @@
+student_id,company,package_lpa,offer_status,role
+3100,Google,45,Accepted,Software Engineer
+3101,TCS,4,Rejected,Developer
+3102,Microsoft,40,Accepted,Software Engineer
+3103,Amazon,42,Accepted,Backend Engineer
+3104,Infosys,3.5,Rejected,Developer
+3105,Wipro,3.2,Rejected,Support Engineer
+3106,Google,44,Accepted,Software Engineer
+3107,Accenture,6,Rejected,Analyst
+3108,Microsoft,38,Accepted,Data Engineer
+3109,Capgemini,5,Accepted,Analyst
+3110,TCS,3.5,Rejected,Support Engineer
+3111,Amazon,41,Accepted,Backend Engineer
+3112,Infosys,4,Rejected,Developer
+3113,Google,46,Accepted,Software Engineer
+3114,IBM,6.5,Accepted,Data Analyst
+3115,Microsoft,43,Accepted,Software Engineer
+3116,Amazon,39,Accepted,Backend Engineer
+3117,TCS,4,Rejected,Developer
+3118,Google,47,Accepted,Software Engineer
+3119,Wipro,3.2,Rejected,Support Engineer
+3120,Infosys,3.8,Rejected,Developer
+3121,Amazon,40,Accepted,Backend Engineer
+3122,IBM,6,Accepted,Data Analyst
+3123,Microsoft,44,Accepted,Software Engineer
+3124,Google,48,Accepted,Software Engineer
+3125,Accenture,5.5,Rejected,Analyst
+3126,Amazon,41,Accepted,Backend Engineer
+3127,TCS,3.5,Rejected,Developer
+3128,Infosys,4.2,Accepted,Developer
+3129,Wipro,3.3,Rejected,Support Engineer
+3130,Google,50,Accepted,Software Engineer
+3131,Microsoft,45,Accepted,Software Engineer
+3132,Amazon,42,Accepted,Backend Engineer
+3133,Google,52,Accepted,Software Engineer
+3134,TCS,4,Rejected,Developer
+3135,Accenture,6,Accepted,Analyst
+3136,IBM,7,Accepted,Data Scientist
+3137,Infosys,4,Rejected,Developer
+3138,Google,49,Accepted,Software Engineer
+3139,Amazon,43,Accepted,Backend Engineer
+3140,Wipro,3.2,Rejected,Support Engineer
+3141,Microsoft,46,Accepted,Software Engineer
+3142,Accenture,5.8,Rejected,Analyst
+3143,IBM,6.5,Accepted,Data Analyst
+3144,TCS,3.8,Rejected,Developer
+3145,Google,53,Accepted,Software Engineer
+3146,Amazon,44,Accepted,Backend Engineer
+3147,Infosys,4,Rejected,Developer
+3148,Microsoft,48,Accepted,Software Engineer
+3149,Google,51,Accepted,Software Engineer

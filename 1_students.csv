@@ -1,0 +1,51 @@
+student_id,name,college_name,current_level,avg_score,interview_status,placed
+3100,Arjun,IIT Delhi,85,88,Yes,1
+3101,Riya,IIT Bombay,60,65,Yes,0
+3102,Aman,IIT Kanpur,75,70,Yes,1
+3103,Sneha,IIT Madras,90,92,Yes,1
+3104,Rahul,NIT Trichy,55,50,No,0
+3105,Priya,NIT Surathkal,40,45,No,0
+3106,Karan,DTU Delhi,78,80,Yes,1
+3107,Neha,NSUT Delhi,62,60,Yes,0
+3108,Aditya,IIIT Hyderabad,88,85,Yes,1
+3109,Isha,VIT Vellore,70,72,Yes,1
+3110,Vikram,SRM University,45,48,No,0
+3111,Anjali,Manipal Institute of Technology,80,82,Yes,1
+3112,Deepak,Amity University,50,55,No,0
+3113,Pooja,Chandigarh University,65,68,Yes,1
+3114,Sahil,LPU Punjab,58,60,No,0
+3115,Manav,IIT Delhi,92,94,Yes,1
+3116,Meera,IIT Bombay,88,90,Yes,1
+3117,Rohit,IIT Kanpur,70,72,Yes,1
+3118,Simran,IIT Madras,95,96,Yes,1
+3119,Ashish,NIT Trichy,40,42,No,0
+3120,Divya,NIT Surathkal,55,58,No,0
+3121,Nikhil,NIT Warangal,77,79,Yes,1
+3122,Kavya,NIT Calicut,66,68,Yes,1
+3123,Yash,DTU Delhi,89,91,Yes,1
+3124,Tanya,NSUT Delhi,73,75,Yes,1
+3125,Varun,IIIT Hyderabad,52,54,No,0
+3126,Swati,IIIT Bangalore,84,86,Yes,1
+3127,Himanshu,VIT Chennai,48,50,No,0
+3128,Ayesha,SRM University,69,71,Yes,1
+3129,Pranav,Manipal Institute of Technology,60,63,No,0
+3130,Ankit,BITS Pilani,91,93,Yes,1
+3131,Shreya,BITS Goa,87,89,Yes,1
+3132,Harsh,BITS Hyderabad,76,78,Yes,1
+3133,Rekha,Jadavpur University,94,95,Yes,1
+3134,Manish,Anna University,43,45,No,0
+3135,Neelam,PEC Chandigarh,57,59,No,0
+3136,Abhishek,MS Ramaiah Institute,79,81,Yes,1
+3137,Komal,BMS College of Engineering,64,66,Yes,1
+3138,Suresh,PES University,90,92,Yes,1
+3139,Ritika,KIIT Bhubaneswar,71,73,Yes,1
+3140,Alok,Graphic Era University,46,49,No,0
+3141,Khushi,Galgotias University,83,85,Yes,1
+3142,Dev,UPES Dehradun,51,53,No,0
+3143,Sonia,MIT Pune,67,69,Yes,1
+3144,Omkar,DY Patil Institute,59,61,No,0
+3145,Ivan,Symbiosis Institute of Technology,93,95,Yes,1
+3146,Maya,Jamia Millia Islamia,89,91,Yes,1
+3147,Prakash,Aligarh Muslim University,74,76,Yes,1
+3148,Diya,University of Hyderabad,96,97,Yes,1
+3149,Zoya,Christ University,85,87,Yes,1

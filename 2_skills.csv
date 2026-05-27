@@ -1,0 +1,21 @@
+skill,difficulty_level,pass_rate
+Python,Easy,0.85
+SQL,Medium,0.72
+Data Structures,Hard,0.58
+Machine Learning,Hard,0.55
+Statistics,Medium,0.68
+Excel,Easy,0.90
+Power BI,Medium,0.75
+Communication,Easy,0.88
+Aptitude,Medium,0.70
+DBMS,Medium,0.73
+Operating Systems,Hard,0.60
+Computer Networks,Hard,0.57
+HTML/CSS,Easy,0.92
+Java,Medium,0.74
+C++,Hard,0.62
+Problem Solving,Hard,0.50
+Critical Thinking,Medium,0.78
+Data Visualization,Medium,0.80
+Deep Learning,Hard,0.52
+Git/GitHub,Easy,0.86

@@ -1,0 +1,44 @@
+college_name,placement_rate,avg_package
+IIT Delhi,0.97,20
+IIT Bombay,0.98,22
+IIT Kanpur,0.95,18
+IIT Madras,0.96,19
+IIT Kharagpur,0.94,17
+IIT Roorkee,0.93,16
+IIT Guwahati,0.92,15
+NIT Trichy,0.88,12
+NIT Surathkal,0.87,11
+NIT Warangal,0.86,11
+NIT Calicut,0.85,10
+DTU Delhi,0.89,13
+NSUT Delhi,0.86,12
+IIIT Hyderabad,0.92,15
+IIIT Bangalore,0.90,14
+BITS Pilani,0.96,21
+BITS Goa,0.93,18
+BITS Hyderabad,0.92,17
+VIT Vellore,0.80,8
+VIT Chennai,0.78,7
+SRM University,0.75,6
+Manipal Institute of Technology,0.82,9
+Amity University,0.68,5
+Chandigarh University,0.72,6
+LPU Punjab,0.70,5.5
+Shiv Nadar University,0.83,10
+Thapar Institute,0.85,11
+Jadavpur University,0.91,14
+Anna University,0.89,12
+PES University,0.85,11
+MS Ramaiah Institute,0.81,9
+BMS College of Engineering,0.80,8
+KIIT Bhubaneswar,0.79,7
+Graphic Era University,0.76,6
+Galgotias University,0.74,6
+UPES Dehradun,0.77,7
+MIT Pune,0.83,9
+Symbiosis Institute of Technology,0.86,12
+Jamia Millia Islamia,0.88,13
+Aligarh Muslim University,0.87,12
+University of Hyderabad,0.90,14
+Christ University,0.84,10
+Presidency University Kolkata,0.81,9
